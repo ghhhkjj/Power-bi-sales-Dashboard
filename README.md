@@ -47,4 +47,4 @@ The dashboard provides insights into:
 * Automated manual sales reporting process
 * Improved business data visualization and analysis
 * Enabled faster decision-making through interactive dashboards
-* Simplified complex sales data into easy-to-understand reports..
+* Simplified complex sales data into easy-to-understand reports
